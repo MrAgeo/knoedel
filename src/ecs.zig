@@ -111,7 +111,7 @@ pub const Entity = enum(u64) {
         return @as(*const Fields, @ptrCast(ent)).*;
     }
 
-    const Fields = packed struct {
+    const Fields = bitpack struct {
         idx: u32,
         gen: u32,
     };
